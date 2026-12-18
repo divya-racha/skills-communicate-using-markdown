@@ -1,5 +1,7 @@
 # Daily Learning
 ## Morning Planning
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+
 - [x] Create a branch
 - [x] Add a file
 - [ ] Create a pull request
